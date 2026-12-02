@@ -86,13 +86,6 @@ A full-stack e-commerce platform combining traditional online shopping with auct
 
 **Technologies:** `Spring Boot` `Angular` `MySQL` `REST API` `JWT`
 
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chaimaBnAicha&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chaimaBnAicha&layout=compact&theme=tokyonight)
-
 ---
 
 ## 📫 Let's Connect!

@@ -1,44 +1,106 @@
-# 👋 Bonjour, je suis Chaima Ben Aicha  
+# 👋 Hi, I'm Chaima Ben Aicha
 
-🎓 Étudiante en dernière année de cycle ingénieur en **Génie Logiciel** à l'ESPRIT.  
-💻 Passionnée par le **développement Full-Stack**, l'architecture logicielle et les solutions innovantes.  
-🌱 Je me spécialise dans **Spring Boot**, **.NET**, **Angular**, et les **architectures microservices**.  
-🚀 Je suis actuellement à la recherche d'un **stage PFE** pour mettre en pratique mes compétences techniques et contribuer à des projets concrets.  
+### 💻 Software Engineer | Full-Stack Developer
 
----
+🎓 Software Engineering graduate from **ESPRIT – Tunisia**.
 
-## 🛠 Compétences Techniques  
-- **Frontend :** Angular (TypeScript), HTML, CSS, Bootstrap  
-- **Backend :** Java (Spring Boot), .NET, PHP, Python  
-- **Bases de données :** MySQL, PostgreSQL, MongoDB  
-- **Architecture :** Microservices, REST API  
-- **Gestion de projet :** Agile/Scrum, Jira, Git/GitHub  
+💡 Passionate about software development, scalable architectures, and building innovative digital solutions.
+
+🚀 Interested in **Backend Development, Full-Stack Engineering, Microservices, Cloud Technologies, and AI-powered applications**.
+
+🌱 Always learning, exploring new technologies, and taking on new technical challenges.
+
+🎯 Open to professional opportunities and exciting collaborations.
 
 ---
 
-## 📌 Projets Clés  
-### 🏗️ Application de Gestion de Construction avec IA  
-- Développement d’une application complète de gestion de projets de construction (demande → validation).  
-- Intégration d’un système de recommandation basé sur le **Machine Learning** pour évaluer la faisabilité des projets.  
-- Utilisation d’un **Decision Support Dashboard** pour accélérer la prise de décision.  
+## 🛠️ Technical Skills
 
-**Technologies :** Spring Boot, Angular, Python (ML), Google Maps API  
+### 💻 Programming Languages & Frameworks
+- **Backend:** Java, Spring Boot, .NET, PHP, Symfony, Python
+- **Frontend:** Angular, React, TypeScript, JavaScript, HTML5, CSS3, Bootstrap
+
+### 🗄️ Databases
+- MySQL
+- PostgreSQL
+- MongoDB
+
+### 🏗️ Architecture & Development
+- Microservices Architecture
+- RESTful APIs
+- Software Design & Development
+- Authentication & Authorization (JWT, Keycloak)
+
+### ⚙️ Tools & Methodologies
+- Git & GitHub
+- Docker
+- Jira
+- Agile / Scrum
+- Postman
 
 ---
 
-### 🛒 Application E-commerce (Vente & Enchères)  
-- Développement d’une plateforme e-commerce avec vente classique et enchères en temps réel.  
-- Mise en place d’un tableau de bord admin pour gérer produits, commandes et utilisateurs.  
+## 🚀 Featured Projects
 
-**Technologies :** Spring Boot, Angular, MySQL, REST API  
+
+### 📄 Document Management System (DMS)
+
+A microservices-based Document Management System designed to simplify document creation, editing, organization, and approval workflows.
+
+**Key Features:**
+- Document upload and content extraction.
+- Dynamic document editor and template management.
+- Automated document workflows.
+- User and role management.
+- AI-assisted document analysis.
+
+**Technologies:** `Spring Boot` `React` `MySQL` `Keycloak` `Microservices`
 
 ---
 
-## 📫 Me Contacter  
-- **Email :** [benaichachaima3@gmail.com](mailto:benaichachaima3@gmail.com)  
-- **LinkedIn :** [linkedin.com/in/chaimabenaicha](https://linkedin.com/in/chaimabenaicha)  
-- **GitHub :** [github.com/chaimaBnAicha](https://github.com/chaimaBnAicha)  
+
+### 🏗️ Construction Management Platform with AI
+
+A web application designed to manage construction projects, from initial requests to validation and decision-making.
+
+**Key Features:**
+- Complete construction project management workflow.
+- Machine Learning-based recommendation system to evaluate project feasibility.
+- Decision Support Dashboard for better decision-making.
+- Interactive maps integration.
+
+**Technologies:** `Spring Boot` `Angular` `Python` `Machine Learning` `Google Maps API`
 
 ---
 
-⭐ **N’hésite pas à explorer mes projets et à me suivre pour voir mes futures contributions !**
+### 🛒 E-commerce & Online Auction Platform
+
+A full-stack e-commerce platform combining traditional online shopping with auction-based sales.
+
+**Key Features:**
+- Traditional product sales and online auctions.
+- Real-time auction management.
+- Product, order, and user management.
+- Administrative dashboard.
+- Role-based authentication and authorization.
+
+**Technologies:** `Spring Boot` `Angular` `MySQL` `REST API` `JWT`
+
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=chaimaBnAicha&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chaimaBnAicha&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Let's Connect!
+
+- 📧 **Email:** [benaichachaima3@gmail.com](mailto:benaichachaima3@gmail.com)
+- 💼 **LinkedIn:** [Chaima Ben Aicha](https://linkedin.com/in/chaimabenaicha)
+- 🐙 **GitHub:** [chaimaBnAicha](https://github.com/chaimaBnAicha)
+
+---
+
+⭐ *Building, learning, and turning ideas into software solutions.*
